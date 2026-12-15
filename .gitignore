@@ -13,3 +13,5 @@ venv/
 signieren/
 .venv_linux/
 release/
+PDF-SplitExport.exe
+build/
